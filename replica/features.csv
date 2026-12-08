@@ -1,0 +1,49 @@
+feature,area,priority,original,clone,notes
+Editor kanvas drag-drop (teks bentuk gambar),editor,must,yes,yes,
+Banyak halaman per desain,editor,must,yes,yes,
+Ukuran khusus & preset,editor,must,yes,yes,
+Urungkan/ulangi,editor,must,yes,yes,
+Lapisan kunci kelompok rata sebar,editor,must,yes,yes,
+Garis bantu jepret,editor,must,yes,yes,
+Penggaris grid margin bleed,editor,should,yes,yes,"grid + jepret, margin, bleed 3 mm"
+Potong (crop) gambar bebas,photo,must,yes,yes,rasio bebas/1:1/4:5/3:4/16:9/9:16
+Filter & penyesuaian foto,photo,must,yes,yes,
+Bingkai potong (frame),photo,must,yes,yes,
+Hapus latar foto,ai,must,yes,yes,AI di perangkat
+Penghapus objek (Magic Eraser),ai,should,yes,yes,PatchMatch di perangkat
+Ambil objek jadi lapisan (Magic Grab),ai,could,yes,no,W2
+Perluas gambar (Magic Expand),ai,could,yes,no,W2; butuh model edit gambar
+Edit area dengan perintah (Magic Edit),ai,could,yes,no,W2
+Pembesar resolusi gambar (Upscaler),ai,could,yes,no,W2
+Pembuat latar foto AI,ai,should,yes,yes,Foto AI Pollinations
+Desain dari perintah (Magic Design),ai,must,yes,yes,Pollinations
+Tulis ajaib (Magic Write),ai,must,yes,yes,
+Terjemahkan seluruh desain,ai,must,yes,yes,16 bahasa
+Magic Resize ke banyak ukuran sekaligus,brand,must,yes,yes,
+Brand Kit (warna font logo),brand,must,yes,yes,1 Brand Kit
+Gaya / samakan palet desain (Styles),brand,should,yes,yes,
+Beranda: banyak desain tersimpan & folder,home,must,yes,partial,"banyak desain, cari, bintang; folder belum"
+Simpan sebagai template sendiri,home,should,yes,yes,
+Riwayat versi,home,should,yes,yes,"otomatis tiap 5 menit, maks 12"
+Efek teks (bayangan lift hollow neon latar),text,must,yes,yes,8 efek
+Teks melengkung,text,must,yes,yes,
+Font unggahan,text,must,yes,yes,
+Grafik / diagram data (Charts),elements,should,yes,yes,batang garis pai donat
+Tabel,elements,should,yes,yes,
+Kode QR,elements,should,yes,yes,tautan WhatsApp WiFi teks
+Ikon stiker bentuk garis,elements,must,yes,yes,
+Foto stok (pencarian),elements,should,yes,yes,"Openverse CC, bukan pustaka Canva"
+Animasi elemen & transisi,video,must,yes,yes,
+Ekspor video GIF,video,must,yes,yes,
+Linimasa video & audio multi-klip,video,could,yes,no,ada di KLM Cut
+Mode presentasi layar penuh,present,should,yes,yes,
+Buat massal dari CSV (Bulk Create),brand,should,yes,yes,
+Ekspor PNG JPG PDF SVG,export,must,yes,yes,
+Ekspor CMYK cetak + bleed,export,must,yes,yes,
+PWA offline,platform,should,yes,yes,
+Sinkron awan antar perangkat,platform,should,yes,no,W3 butuh Supabase
+Mockup produk,elements,could,yes,no,W2
+Kolaborasi komentar real-time,collab,skip,yes,no,pengguna: tidak perlu
+Penjadwal konten sosmed,publish,skip,yes,no,butuh akun & API tiap platform
+"Pustaka 141 juta aset & 3,6 juta template Canva",content,skip,yes,no,lisensi milik Canva; diganti aset terbuka + AI
+Cetak & kirim (Canva Print),publish,skip,yes,no,kemitraan percetakan

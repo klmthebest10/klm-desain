@@ -21,7 +21,7 @@ jobs:
       - name: Kumpulkan berkas aplikasi web
         run: |
           mkdir -p /tmp/web
-          rsync -a --exclude '.git' --exclude '.github' --exclude 'android' --exclude 'launcher' --exclude 'README.md' ./ /tmp/web/
+          rsync -a --exclude '.git' --exclude '.github' --exclude 'android' --exclude 'launcher' --exclude 'README.md' --exclude 'replica' ./ /tmp/web/
           ls /tmp/web | head -50
 
       - uses: actions/setup-go@v5
